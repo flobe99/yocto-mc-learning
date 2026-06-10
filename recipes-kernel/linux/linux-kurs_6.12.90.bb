@@ -19,8 +19,9 @@ SRC_URI = "${KERNEL_GIT};branch=linux-6.12.y \
 	   file://defconfig \
 	  "
 
-# SRC_URI:append:dev = " file://dev.cfg \
-#                      "
+SRC_URI:append:dev = " file://leak.cfg \
+                      "
+
 # SRC_URI:append = " file://0001-init-cmdline.patch"
 
 S = "${WORKDIR}/git"
